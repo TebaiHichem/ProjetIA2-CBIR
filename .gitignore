@@ -1,0 +1,5 @@
+envCBIR/
+__pycache__/
+*.pyc
+*.pkl
+*.npy

@@ -1,0 +1,60 @@
+## Description
+application web de recherche d’images par le contenu (CBIR).
+L’utilisateur téléverse une image, le système prédit sa classe, puis affiche les images les plus similaires du dataset.
+
+## Technologies utilisées
+
+- Python
+- Streamlit
+- OpenCV
+- NumPy
+- Scikit-learn
+- Mahotas
+- Bitdesc
+
+## Descripteurs utilisés
+
+- GLCM
+- Haralick
+- Bitdesc
+- Concaténation
+
+## Modèles testés
+
+- Random Forest
+- Decision Tree
+- SVM
+
+Le meilleur modèle obtenu est Random Forest.
+
+## Distances utilisées
+
+- Euclidienne
+- Canberra
+- Cosinus
+
+## Étapes d’exécution
+
+1. Activer l’environnement virtuel :
+
+envCBIR\Scripts\activate
+
+2. Générer les caractéristiques :
+
+python extraction.py
+
+3. Entraîner le modèle :
+
+python train_model.py
+
+4. Lancer l’application :
+
+streamlit run app.py
+
+## Utilisation
+
+1. Téléverser une image.
+2. Choisir le nombre d’images similaires.
+3. Choisir la distance.
+4. Cliquer sur Rechercher.
+5. Voir la classe prédite et les résultats.
